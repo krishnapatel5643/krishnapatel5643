@@ -22,6 +22,7 @@ I'm an enthusiastic computer science student interested in building practical so
 ## 🚀 Projects
 ### 🔐 SūtraNet — AI-Powered Criminal Network Analysis
 An AI-powered cybersecurity project developed with Team K.U.C.H. for SIH 2026. The platform focuses on connecting criminal intelligence across multiple sources to identify relationships and patterns. Selected among the Top 100 teams representing Karnavati University.
+
 🔗 [View Project on GitHub](https://github.com/Nisarg-Pandyaa/Criminal-Network-Analysis)
 
 ### AI-Based Cloud Threat Detection
