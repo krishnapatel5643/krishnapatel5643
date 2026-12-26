@@ -20,14 +20,13 @@ I'm an enthusiastic computer science student interested in building practical so
 - **Tools:** Git, GitHub, VS Code
 
 ## 🚀 Projects
-### Criminal Network Analysis
-Explore the [Criminal Network Analysis repository](https://github.com/Nisarg-Pandyaa/Criminal-Network-Analysis).
+### 🔐 SūtraNet — AI-Powered Criminal Network Analysis
+An AI-powered cybersecurity project developed with Team K.U.C.H. for SIH 2026. The platform focuses on connecting criminal intelligence across multiple sources to identify relationships and patterns. Selected among the Top 100 teams representing Karnavati University.
+🔗 [View Project on GitHub](https://github.com/Nisarg-Pandyaa/Criminal-Network-Analysis)
 
 ### AI-Based Cloud Threat Detection
 A cloud security project focused on identifying suspicious activities and presenting detection results through a dashboard.
 
-### SūtraNet — AI-Powered Criminal Network Analysis
-A cybersecurity-focused hackathon solution developed with Team K.U.C.H. Selected among the Top 100 teams representing Karnavati University at SIH 2026.
 
 ## 📊 GitHub Stats
 
